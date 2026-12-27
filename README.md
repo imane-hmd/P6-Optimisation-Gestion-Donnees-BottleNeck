@@ -1,5 +1,7 @@
 # P6 – Optimisation de la gestion des données d'une boutique | BottleNeck
 
+<img src="./Visuels/Logo_BottleNeck.webp" width="220" alt="Logo BottleNeck">
+
 **Projet professionnalisant – Parcours Data Analyst | OpenClassrooms | Septembre 2026**
 
 ## Sommaire
